@@ -24,7 +24,7 @@ The plugin adds the DynamicTrack connector and two skills that tell Claude which
 
 Access is read-only. Claude can read your vehicles' positions, trips and reports, but cannot change settings, edit vehicles or send commands to trackers. You only see your own company's vehicles. Each report covers at most 30 days. Data is read from DynamicTrack when you ask and is not stored by the connector.
 
-Access must be enabled for your account by Dynamic Track. Contact your Dynamic Track representative or info@totaldynamictech.com.
+Access must be enabled for your account by Dynamic Move. Contact your Dynamic Move representative or info@totaldynamictech.com.
 
 ## Support
 
