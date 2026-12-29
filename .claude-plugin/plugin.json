@@ -1,7 +1,7 @@
 {
   "name": "dynamictrack",
   "displayName": "DynamicTrack",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Ask Claude about your DynamicTrack GPS fleet: live vehicle status, trips, mileage, idling, speeding, fuel, geofences and alarms, and turn them into reports, tables and charts.",
   "author": {
     "name": "Dynamic Move Technology Sdn Bhd",
