@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dynamictrack": {
+      "type": "http",
+      "url": "https://dynamictrack.tdtgps.com/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "dynamictrack",
+  "displayName": "DynamicTrack",
+  "version": "1.1.1",
+  "description": "Ask Claude about your DynamicTrack GPS fleet: live vehicle status, trips, mileage, idling, speeding, fuel, geofences and alarms, and turn them into reports, tables and charts.",
+  "author": {
+    "name": "Dynamic Track Sdn Bhd",
+    "url": "https://dynamictrack.tdtgps.com",
+    "email": "info@totaldynamictech.com"
+  },
+  "homepage": "https://dynamictrack.tdtgps.com",
+  "license": "Proprietary",
+  "keywords": [
+    "gps",
+    "fleet",
+    "telematics",
+    "reports",
+    "malaysia"
+  ],
+  "icon": "./logo.png",
+  "privacyPolicyUrl": "https://dynamictrack.tdtgps.com/privacy.html",
+  "termsOfServiceUrl": "https://dynamictrack.tdtgps.com/terms.html",
+  "documentationUrl": "https://dynamictrack.tdtgps.com"
+}
