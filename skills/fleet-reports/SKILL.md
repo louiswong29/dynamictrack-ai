@@ -5,7 +5,7 @@ description: Build fleet reports from DynamicTrack GPS data. Use when the user a
 
 # DynamicTrack fleet reports
 
-Data comes from the DynamicTrack connector (tools `list_vehicles`, `list_groups`, `vehicle_status`, `fleet_settings`, `run_report`). It is read-only and only covers the signed-in company's vehicles.
+Data comes from the DynamicTrack connector (tools `list_vehicles`, `list_groups`, `vehicle_status`, `fleet_settings`, `run_report`, `get_records`, `icop_data`). It is read-only and only covers the signed-in company's vehicles.
 
 ## Steps
 1. Work out the vehicles and the period. "Yesterday", "last week", "this month" are Malaysia time (UTC+8). If the user names no vehicle, use all vehicles.
@@ -24,6 +24,9 @@ Data comes from the DynamicTrack connector (tools `list_vehicles`, `list_groups`
    - odometer totals -> `total-odometer`
    - "where is it now", online/offline, ignition -> `vehicle_status`
    - speed limits, which vehicles have a fuel sensor, geofence list and sizes -> `fleet_settings`
+   - over-speed by road type -> `dynamic-speeding` / `over-speed`; crashes -> `crash-analysis`; off-route / forbidden stops -> `unauthorized-route` / `unauthorized-stop`; temperature -> `cooling-temperature`; CO2 -> `carbon-footprint`; road tax / insurance / permit due -> `vehicle-trailer-renewal`; driver attendance / working time -> `driver-attendance` / `driver-working-time`
+   - drivers, licences, maintenance due, toll, Touch 'n Go, refuel records, fuel card statements, trips/jobs, route plans, warning letters, equipment and trailer registers -> `get_records` with the matching `dataset`
+   - ICOP / TMS jobs, checklists, trailers, device dues -> `icop_data` (only for companies that use ICOP; give `month` as YYYY-MM, and a plate / driver name / trailer number when asked about one)
 4. `run_report` takes at most 90 days. For longer periods (a year, a half-year), call it once per quarter and combine the results yourself.
 5. Results are paged (`page` / `pages` / `total_rows`). When `pages` is more than 1 and the user needs totals or the full list, fetch the remaining pages before answering. Never present page 1 as the whole result.
 

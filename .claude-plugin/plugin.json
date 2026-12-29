@@ -1,8 +1,8 @@
 {
   "name": "dynamictrack",
   "displayName": "DynamicTrack",
-  "version": "1.1.2",
-  "description": "Ask Claude about your DynamicTrack GPS fleet: live vehicle status, trips, mileage, idling, speeding, fuel, geofences and alarms, and turn them into reports, tables and charts.",
+  "version": "1.2.0",
+  "description": "Ask Claude about your DynamicTrack GPS fleet: live vehicle status, trips, mileage, idling, speeding, fuel, geofences, alarms, drivers, maintenance, toll, Touch 'n Go and ICOP records, and turn them into reports, tables and charts. Read-only.",
   "author": {
     "name": "Dynamic Move Technology Sdn Bhd",
     "url": "https://dynamictrack.tdtgps.com",
